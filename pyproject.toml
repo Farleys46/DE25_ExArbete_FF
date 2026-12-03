@@ -1,0 +1,20 @@
+[project]
+name = "de25-exarbete-ff"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "dagster>=1.13.30",
+    "dagster-dbt>=0.29.30",
+    "dagster-webserver>=1.13.30",
+    "dbt-bigquery>=1.7.9",
+    "dlt[bigquery]>=1.32.0",
+    "ipykernel>=7.4.0",
+    "jupyter>=1.1.1",
+    "pandas>=3.1.1",
+    "plotly>=7.1.0",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+    "streamlit>=1.67.0",
+]
