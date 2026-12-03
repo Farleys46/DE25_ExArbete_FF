@@ -1,0 +1,312 @@
+[
+  {
+    "name": "Whisky Bull Auctions",
+    "slug": "whisky-bull-auctions",
+    "url": "https://www.whiskybull.com/",
+    "buyers_fee": 7.0,
+    "sellers_fee": 0.0,
+    "reserve_fee": 5.0,
+    "listing_fee": 0.0,
+    "base_currency": "GBP"
+  },
+  {
+    "name": "Whisky-Online Auctions",
+    "slug": "whisky-online-auctions",
+    "url": "https://www.whisky-onlineauctions.com/",
+    "buyers_fee": 15.0,
+    "sellers_fee": 0.0,
+    "reserve_fee": 10.0,
+    "listing_fee": 7.0,
+    "base_currency": "GBP"
+  },
+  {
+    "name": "Speyside Whisky Auctions",
+    "slug": "speyside-whisky-auctions",
+    "url": "https://www.speysidewhiskyauctions.co.uk/",
+    "buyers_fee": 10.0,
+    "sellers_fee": 0.0,
+    "reserve_fee": 4.0,
+    "listing_fee": 3.0,
+    "base_currency": "GBP"
+  },
+  {
+    "name": "Highland Whisky Auctions",
+    "slug": "highland-whisky-auctions",
+    "url": "https://www.highlandwhiskyauctions.com/",
+    "buyers_fee": 8.5,
+    "sellers_fee": 0.0,
+    "reserve_fee": 4.0,
+    "listing_fee": 3.0,
+    "base_currency": "GBP"
+  },
+  {
+    "name": "The Whisky Shop Auctions",
+    "slug": "the-whisky-shop-auctions",
+    "url": "https://www.whiskyshop.com/auctions/",
+    "buyers_fee": 12.5,
+    "sellers_fee": 0.0,
+    "reserve_fee": 12.0,
+    "listing_fee": 7.0,
+    "base_currency": "GBP"
+  },
+  {
+    "name": "Australian Whisky Auctions",
+    "slug": "australian-whisky-auctions",
+    "url": "https://www.australianwhiskyauctions.com.au",
+    "buyers_fee": 10.0,
+    "sellers_fee": 0.0,
+    "reserve_fee": 6.0,
+    "listing_fee": 4.0,
+    "base_currency": "AUD"
+  },
+  {
+    "name": "Prestige Whisky Auction",
+    "slug": "prestige-whisky-auction",
+    "url": "https://www.prestigewhiskyauction.com",
+    "buyers_fee": 10.0,
+    "sellers_fee": 0.0,
+    "reserve_fee": 4.0,
+    "listing_fee": 3.0,
+    "base_currency": "GBP"
+  },
+  {
+    "name": "WVA Whisky Auctions",
+    "slug": "wva-whisky-auctions",
+    "url": "https://www.wvawhiskyauctions.co.uk/",
+    "buyers_fee": 10.0,
+    "sellers_fee": 0.0,
+    "reserve_fee": 4.0,
+    "listing_fee": 3.0,
+    "base_currency": "GBP"
+  },
+  {
+    "name": "Just Whisky Auctions",
+    "slug": "just-whisky",
+    "url": "https://www.just-whisky.co.uk/",
+    "buyers_fee": 12.5,
+    "sellers_fee": 0.0,
+    "reserve_fee": 7.5,
+    "listing_fee": 7.5,
+    "base_currency": "GBP"
+  },
+  {
+    "name": "Whisky Hammer",
+    "slug": "whisky-hammer",
+    "url": "https://www.whiskyhammer.co.uk/",
+    "buyers_fee": 12.5,
+    "sellers_fee": 0.0,
+    "reserve_fee": 4.0,
+    "listing_fee": 3.0,
+    "base_currency": "GBP"
+  },
+  {
+    "name": "Whisky Auktion Berlin",
+    "slug": "whisky-auktion-berlin",
+    "url": "https://www.whiskyauktionberlin.de/",
+    "buyers_fee": 14.8,
+    "sellers_fee": 0.0,
+    "reserve_fee": 7.0,
+    "listing_fee": 5.5,
+    "base_currency": "EUR"
+  },
+  {
+    "name": "Scotch Whisky Auctions",
+    "slug": "scotchwhiskyauctions",
+    "url": "https://www.scotchwhiskyauctions.com/",
+    "buyers_fee": 15.0,
+    "sellers_fee": 0.0,
+    "reserve_fee": 10.0,
+    "listing_fee": 8.0,
+    "base_currency": "GBP"
+  },
+  {
+    "name": "The Grand Whisky Auction",
+    "slug": "thegrandwhiskyauction",
+    "url": "https://www.thegrandwhiskyauction.com/",
+    "buyers_fee": 12.5,
+    "sellers_fee": 5.0,
+    "reserve_fee": 7.5,
+    "listing_fee": 5.0,
+    "base_currency": "GBP"
+  },
+  {
+    "name": "European Whisky Auctions",
+    "slug": "european-whisky-auctions",
+    "url": "https://europeanwhiskyauctions.com/",
+    "buyers_fee": 10.0,
+    "sellers_fee": 5.0,
+    "reserve_fee": 6.5,
+    "listing_fee": 2.0,
+    "base_currency": "EUR"
+  },
+  {
+    "name": "Whisky Auctioneer",
+    "slug": "whiskyauctioneer",
+    "url": "https://www.whiskyauctioneer.com/",
+    "buyers_fee": 12.5,
+    "sellers_fee": 5.0,
+    "reserve_fee": 10.0,
+    "listing_fee": 6.0,
+    "base_currency": "GBP"
+  },
+  {
+    "name": "Unicorn Auctions",
+    "slug": "unicorn-auctions",
+    "url": "https://bid.unicornauctions.com/",
+    "buyers_fee": 15.0,
+    "sellers_fee": 5.0,
+    "reserve_fee": 0.0,
+    "listing_fee": 5.0,
+    "base_currency": "USD"
+  },
+  {
+    "name": "Global Whisky Auctions",
+    "slug": "global-whisky-auctions",
+    "url": "https://www.globalwhiskyauctions.com",
+    "buyers_fee": 10.0,
+    "sellers_fee": 5.0,
+    "reserve_fee": 3.0,
+    "listing_fee": 4.0,
+    "base_currency": "GBP"
+  },
+  {
+    "name": "WhiskyTrades Auction",
+    "slug": "whisky-trades-auction",
+    "url": "https://www.whiskytrades.com/",
+    "buyers_fee": 12.5,
+    "sellers_fee": 5.0,
+    "reserve_fee": 8.5,
+    "listing_fee": 5.0,
+    "base_currency": "EUR"
+  },
+  {
+    "name": "Irish Whiskey Auctions",
+    "slug": "irish-whiskey-auctions",
+    "url": "https://irishwhiskeyauctions.ie",
+    "buyers_fee": 10.0,
+    "sellers_fee": 5.0,
+    "reserve_fee": 8.0,
+    "listing_fee": 4.0,
+    "base_currency": "EUR"
+  },
+  {
+    "name": "Rum Auctioneer",
+    "slug": "rumauctioneer",
+    "url": "https://www.rumauctioneer.com/",
+    "buyers_fee": 12.5,
+    "sellers_fee": 5.0,
+    "reserve_fee": 4.0,
+    "listing_fee": 3.0,
+    "base_currency": "GBP"
+  },
+  {
+    "name": "Whiskey Bidders",
+    "slug": "whiskey-bidders",
+    "url": "https://www.whiskeybidders.com/",
+    "buyers_fee": 10.0,
+    "sellers_fee": 5.0,
+    "reserve_fee": 8.0,
+    "listing_fee": 4.0,
+    "base_currency": "EUR"
+  },
+  {
+    "name": "RumTrades Auction",
+    "slug": "rum-trades-auction",
+    "url": "https://www.rumtrades.com/",
+    "buyers_fee": 12.5,
+    "sellers_fee": 5.0,
+    "reserve_fee": 8.5,
+    "listing_fee": 5.0,
+    "base_currency": "EUR"
+  },
+  {
+    "name": "Celtic Whiskey Auction",
+    "slug": "celtic-whiskey-auction",
+    "url": "https://www.celticwhiskeyauction.com/",
+    "buyers_fee": 10.0,
+    "sellers_fee": 5.0,
+    "reserve_fee": 5.0,
+    "listing_fee": 5.0,
+    "base_currency": "EUR"
+  },
+  {
+    "name": "Whisky.Auction",
+    "slug": "whiskyauction",
+    "url": "https://whisky.auction/",
+    "buyers_fee": 15.0,
+    "sellers_fee": 10.0,
+    "reserve_fee": 4.0,
+    "listing_fee": 3.0,
+    "base_currency": "GBP"
+  },
+  {
+    "name": "WhiskyAuction.com",
+    "slug": "whiskyauctioncom",
+    "url": "https://whiskyauction.com/",
+    "buyers_fee": 10.0,
+    "sellers_fee": 10.0,
+    "reserve_fee": 0.0,
+    "listing_fee": 0.0,
+    "base_currency": "EUR"
+  },
+  {
+    "name": "Sotheby's Whisky Auction",
+    "slug": "sothebys-whisky-auction",
+    "url": "https://www.sothebys.com",
+    "buyers_fee": 25.0,
+    "sellers_fee": 10.0,
+    "reserve_fee": 0.0,
+    "listing_fee": 0.0,
+    "base_currency": "N/A"
+  },
+  {
+    "name": "Catawiki Whisky Auction",
+    "slug": "catawiki",
+    "url": "https://www.catawiki.com/en/c/437-whisky",
+    "buyers_fee": 9.0,
+    "sellers_fee": 12.5,
+    "reserve_fee": 0.0,
+    "listing_fee": 0.0,
+    "base_currency": "EUR"
+  },
+  {
+    "name": "Bonhams Whisky Auction",
+    "slug": "bonhams",
+    "url": "https://www.bonhams.com/",
+    "buyers_fee": 22.0,
+    "sellers_fee": 12.5,
+    "reserve_fee": 0.0,
+    "listing_fee": 0.0,
+    "base_currency": "GBP"
+  },
+  {
+    "name": "McTear's Whisky Auction",
+    "slug": "mctears",
+    "url": "https://www.mctears.co.uk",
+    "buyers_fee": 20.0,
+    "sellers_fee": 12.5,
+    "reserve_fee": 0.0,
+    "listing_fee": 10.0,
+    "base_currency": "GBP"
+  },
+  {
+    "name": "Ebay Whisky Auctions",
+    "slug": "ebay-whisky-auctions",
+    "url": "https://www.ebay.com/b/Whisky-Whiskey/258851/bn_7116422292",
+    "buyers_fee": 0.0,
+    "sellers_fee": 15.0,
+    "reserve_fee": 0.0,
+    "listing_fee": 0.5,
+    "base_currency": "EUR"
+  },
+  {
+    "name": "Waddington's Whisky Auction",
+    "slug": "waddingtons-whisky-auction",
+    "url": "https://www.waddingtons.ca",
+    "buyers_fee": 20.0,
+    "sellers_fee": 20.0,
+    "reserve_fee": 0.0,
+    "listing_fee": 20.0,
+    "base_currency": "CAD"
+  }
+]
