@@ -1,0 +1,1572 @@
+[
+  {
+    "name": "4 Spirits",
+    "slug": "4_spirits",
+    "country": "United States"
+  },
+  {
+    "name": "Aberargie Distillery",
+    "slug": "aberargie",
+    "country": "Scotland"
+  },
+  {
+    "name": "Aber Falls Whisky Distillery",
+    "slug": "aber_falls_whisky",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Aberfeldy",
+    "slug": "aberfeldy",
+    "country": "Scotland"
+  },
+  {
+    "name": "Aberlour",
+    "slug": "aberlour",
+    "country": "Scotland"
+  },
+  {
+    "name": "Ad Gefrin",
+    "slug": "ad_gefrin",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Adnams (Copper House Distillery)",
+    "slug": "adnams_(copper_house_)",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Ailsa Bay",
+    "slug": "ailsa_bay",
+    "country": "Scotland"
+  },
+  {
+    "name": "Akkeshi Distillery",
+    "slug": "akkeshi",
+    "country": "Japan"
+  },
+  {
+    "name": "Allt-a-Bhainne",
+    "slug": "allt-a-bhainne",
+    "country": "Scotland"
+  },
+  {
+    "name": "American Freedom Distillery",
+    "slug": "american_freedom",
+    "country": "United States"
+  },
+  {
+    "name": "Amrut",
+    "slug": "amrut",
+    "country": "India"
+  },
+  {
+    "name": "Annandale Distillery",
+    "slug": "annandale",
+    "country": "Scotland"
+  },
+  {
+    "name": "Arbikie",
+    "slug": "arbikie",
+    "country": "Scotland"
+  },
+  {
+    "name": "Ardbeg",
+    "slug": "ardbeg",
+    "country": "Scotland"
+  },
+  {
+    "name": "Ardgowan Distillery",
+    "slug": "ardgowan",
+    "country": "Scotland"
+  },
+  {
+    "name": "Ardmore",
+    "slug": "ardmore",
+    "country": "Scotland"
+  },
+  {
+    "name": "Ardnahoe Distillery",
+    "slug": "ardnahoe",
+    "country": "Scotland"
+  },
+  {
+    "name": "Ardnamurchan",
+    "slug": "ardnamurchan",
+    "country": "Scotland"
+  },
+  {
+    "name": "Arran",
+    "slug": "arran",
+    "country": "Scotland"
+  },
+  {
+    "name": "A. Smith Bowman",
+    "slug": "a._smith_bowman",
+    "country": "United States"
+  },
+  {
+    "name": "Auchentoshan",
+    "slug": "auchentoshan",
+    "country": "Scotland"
+  },
+  {
+    "name": "Auchnagie",
+    "slug": "auchnagie",
+    "country": "Scotland"
+  },
+  {
+    "name": "Auchroisk",
+    "slug": "auchroisk",
+    "country": "Scotland"
+  },
+  {
+    "name": "Aultmore",
+    "slug": "aultmore",
+    "country": "Scotland"
+  },
+  {
+    "name": "Balblair",
+    "slug": "balblair",
+    "country": "Scotland"
+  },
+  {
+    "name": "Balcones Distilling",
+    "slug": "balcones_distilling",
+    "country": "United States"
+  },
+  {
+    "name": "Ballindalloch",
+    "slug": "ballindalloch",
+    "country": "Scotland"
+  },
+  {
+    "name": "Balmenach",
+    "slug": "balmenach",
+    "country": "Scotland"
+  },
+  {
+    "name": "Balvenie",
+    "slug": "balvenie",
+    "country": "Scotland"
+  },
+  {
+    "name": "Banff",
+    "slug": "banff",
+    "country": "Scotland"
+  },
+  {
+    "name": "Bardstown Bourbon Company",
+    "slug": "bardstown_bourbon_company",
+    "country": "United States"
+  },
+  {
+    "name": "Barrel 21",
+    "slug": "barrel_21",
+    "country": "United States"
+  },
+  {
+    "name": "Barton 1792 Distillery",
+    "slug": "barton_1792",
+    "country": "United States"
+  },
+  {
+    "name": "Batch Distillery",
+    "slug": "batch",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Ben Nevis",
+    "slug": "ben_nevis",
+    "country": "Scotland"
+  },
+  {
+    "name": "BenRiach",
+    "slug": "benriach",
+    "country": "Scotland"
+  },
+  {
+    "name": "Benrinnes",
+    "slug": "benrinnes",
+    "country": "Scotland"
+  },
+  {
+    "name": "Benromach",
+    "slug": "benromach",
+    "country": "Scotland"
+  },
+  {
+    "name": "Ben Wyvis",
+    "slug": "ben_wyvis",
+    "country": "Scotland"
+  },
+  {
+    "name": "Bernheim",
+    "slug": "bernheim",
+    "country": "United States"
+  },
+  {
+    "name": "Bimber",
+    "slug": "bimber",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Bladnoch",
+    "slug": "bladnoch",
+    "country": "Scotland"
+  },
+  {
+    "name": "Blair Athol",
+    "slug": "blair_athol",
+    "country": "Scotland"
+  },
+  {
+    "name": "Boann Distillery",
+    "slug": "boann",
+    "country": "Ireland"
+  },
+  {
+    "name": "Bonnington",
+    "slug": "bonnington",
+    "country": "Scotland"
+  },
+  {
+    "name": "Boone County Distilling Co.",
+    "slug": "boone_county_distilling_co.",
+    "country": "United States"
+  },
+  {
+    "name": "Bowmore",
+    "slug": "bowmore",
+    "country": "Scotland"
+  },
+  {
+    "name": "Bow Street (John Jameson) Distillery",
+    "slug": "bow_street_(john_jameson)",
+    "country": "Ireland"
+  },
+  {
+    "name": "Box",
+    "slug": "box",
+    "country": "Sweden"
+  },
+  {
+    "name": "Braeval",
+    "slug": "braeval",
+    "country": "Scotland"
+  },
+  {
+    "name": "Brora",
+    "slug": "brora",
+    "country": "Scotland"
+  },
+  {
+    "name": "Brown-Forman Distillery",
+    "slug": "brown-forman",
+    "country": "United States"
+  },
+  {
+    "name": "Bruichladdich",
+    "slug": "bruichladdich",
+    "country": "Scotland"
+  },
+  {
+    "name": "Buffalo Trace Distillery",
+    "slug": "buffalo_trace",
+    "country": "United States"
+  },
+  {
+    "name": "Bunnahabhain",
+    "slug": "bunnahabhain",
+    "country": "Scotland"
+  },
+  {
+    "name": "Burren Distillers",
+    "slug": "burren_distillers",
+    "country": "Ireland"
+  },
+  {
+    "name": "Bushmills",
+    "slug": "bushmills",
+    "country": "Ireland"
+  },
+  {
+    "name": "Caledonian",
+    "slug": "caledonian",
+    "country": "Scotland"
+  },
+  {
+    "name": "Cambus",
+    "slug": "cambus",
+    "country": "Scotland"
+  },
+  {
+    "name": "Cameronbridge",
+    "slug": "cameronbridge",
+    "country": "Scotland"
+  },
+  {
+    "name": "Caol Ila",
+    "slug": "caol_ila",
+    "country": "Scotland"
+  },
+  {
+    "name": "Caperdonich",
+    "slug": "caperdonich",
+    "country": "Scotland"
+  },
+  {
+    "name": "Cardhu",
+    "slug": "cardhu",
+    "country": "Scotland"
+  },
+  {
+    "name": "Carsebridge",
+    "slug": "carsebridge",
+    "country": "Scotland"
+  },
+  {
+    "name": "Cascade Hollow Distillery",
+    "slug": "cascade_hollow",
+    "country": "United States"
+  },
+  {
+    "name": "Charbay Distillery & Winery",
+    "slug": "charbay__&_winery",
+    "country": "United States"
+  },
+  {
+    "name": "Chattanooga Whiskey",
+    "slug": "chattanooga_whiskey",
+    "country": "United States"
+  },
+  {
+    "name": "Chichibu",
+    "slug": "chichibu",
+    "country": "Japan"
+  },
+  {
+    "name": "Chita",
+    "slug": "chita",
+    "country": "Japan"
+  },
+  {
+    "name": "Chugoku Jozo",
+    "slug": "chugoku_jozo",
+    "country": "Japan"
+  },
+  {
+    "name": "Clonakilty Distillery",
+    "slug": "clonakilty",
+    "country": "Ireland"
+  },
+  {
+    "name": "Clynelish",
+    "slug": "clynelish",
+    "country": "Scotland"
+  },
+  {
+    "name": "Coleburn",
+    "slug": "coleburn",
+    "country": "Scotland"
+  },
+  {
+    "name": "Coleraine Distillery",
+    "slug": "coleraine",
+    "country": "Ireland"
+  },
+  {
+    "name": "Connacht Distillery",
+    "slug": "connacht",
+    "country": "Ireland"
+  },
+  {
+    "name": "Convalmore",
+    "slug": "convalmore",
+    "country": "Scotland"
+  },
+  {
+    "name": "Cooley",
+    "slug": "cooley",
+    "country": "Ireland"
+  },
+  {
+    "name": "Copper Rivet Distillery",
+    "slug": "copper_rivet",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Cotswolds Distillery",
+    "slug": "cotswolds",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Cragganmore",
+    "slug": "cragganmore",
+    "country": "Scotland"
+  },
+  {
+    "name": "Craigellachie",
+    "slug": "craigellachie",
+    "country": "Scotland"
+  },
+  {
+    "name": "Daftmill",
+    "slug": "daftmill",
+    "country": "Scotland"
+  },
+  {
+    "name": "Dailuaine",
+    "slug": "dailuaine",
+    "country": "Scotland"
+  },
+  {
+    "name": "Dalaruan Distillery",
+    "slug": "dalaruan",
+    "country": "Scotland"
+  },
+  {
+    "name": "Dallas Dhu",
+    "slug": "dallas_dhu",
+    "country": "Scotland"
+  },
+  {
+    "name": "Dalmore",
+    "slug": "dalmore",
+    "country": "Scotland"
+  },
+  {
+    "name": "Dalmunach",
+    "slug": "dalmunach",
+    "country": "Scotland"
+  },
+  {
+    "name": "Dalwhinnie",
+    "slug": "dalwhinnie",
+    "country": "Scotland"
+  },
+  {
+    "name": "Deanston",
+    "slug": "deanston",
+    "country": "Scotland"
+  },
+  {
+    "name": "Dornoch Distillery",
+    "slug": "dornoch",
+    "country": "Scotland"
+  },
+  {
+    "name": "Dragon",
+    "slug": "dragon",
+    "country": "United States"
+  },
+  {
+    "name": "Drumore Distillery",
+    "slug": "drumore",
+    "country": "Scotland"
+  },
+  {
+    "name": "Dufftown",
+    "slug": "dufftown",
+    "country": "Scotland"
+  },
+  {
+    "name": "Dumbarton",
+    "slug": "dumbarton",
+    "country": "Scotland"
+  },
+  {
+    "name": "Durham Distillery",
+    "slug": "durham",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Eagle Distillery",
+    "slug": "eagle",
+    "country": "United States"
+  },
+  {
+    "name": "Echlinville Distillery Ltd",
+    "slug": "echlinville__ltd",
+    "country": "Ireland"
+  },
+  {
+    "name": "Eden Mill",
+    "slug": "eden_mill",
+    "country": "Scotland"
+  },
+  {
+    "name": "Edradour",
+    "slug": "edradour",
+    "country": "Scotland"
+  },
+  {
+    "name": "Eigashima Shuzo",
+    "slug": "eigashima_shuzo",
+    "country": "Japan"
+  },
+  {
+    "name": "Erie",
+    "slug": "erie",
+    "country": "United States"
+  },
+  {
+    "name": "Falkirk Distillery Company",
+    "slug": "falkirk__company",
+    "country": "Scotland"
+  },
+  {
+    "name": "Fettercairn",
+    "slug": "fettercairn",
+    "country": "Scotland"
+  },
+  {
+    "name": "Four Roses Distillery",
+    "slug": "four_roses",
+    "country": "United States"
+  },
+  {
+    "name": "Fuji Gotemba",
+    "slug": "fuji_gotemba",
+    "country": "Japan"
+  },
+  {
+    "name": "Garrison Brothers Distillery",
+    "slug": "garrison_brothers",
+    "country": "United States"
+  },
+  {
+    "name": "Girvan",
+    "slug": "girvan",
+    "country": "Scotland"
+  },
+  {
+    "name": "Glen Albyn",
+    "slug": "glen_albyn",
+    "country": "Scotland"
+  },
+  {
+    "name": "Glenallachie",
+    "slug": "glenallachie",
+    "country": "Scotland"
+  },
+  {
+    "name": "Glenburgie",
+    "slug": "glenburgie",
+    "country": "Scotland"
+  },
+  {
+    "name": "Glencadam",
+    "slug": "glencadam",
+    "country": "Scotland"
+  },
+  {
+    "name": "Glendalough Distillery",
+    "slug": "glendalough",
+    "country": "Ireland"
+  },
+  {
+    "name": "Glendronach",
+    "slug": "glendronach",
+    "country": "Scotland"
+  },
+  {
+    "name": "Glendullan",
+    "slug": "glendullan",
+    "country": "Scotland"
+  },
+  {
+    "name": "Glen Elgin",
+    "slug": "glen_elgin",
+    "country": "Scotland"
+  },
+  {
+    "name": "Glenesk",
+    "slug": "glenesk",
+    "country": "Scotland"
+  },
+  {
+    "name": "Glenfarclas",
+    "slug": "glenfarclas",
+    "country": "Scotland"
+  },
+  {
+    "name": "Glenfiddich",
+    "slug": "glenfiddich",
+    "country": "Scotland"
+  },
+  {
+    "name": "Glen Flagler",
+    "slug": "glen_flagler",
+    "country": "Scotland"
+  },
+  {
+    "name": "Glenfoyle",
+    "slug": "glenfoyle",
+    "country": "Scotland"
+  },
+  {
+    "name": "Glen Garioch",
+    "slug": "glen_garioch",
+    "country": "Scotland"
+  },
+  {
+    "name": "Glenglassaugh",
+    "slug": "glenglassaugh",
+    "country": "Scotland"
+  },
+  {
+    "name": "Glengoyne",
+    "slug": "glengoyne",
+    "country": "Scotland"
+  },
+  {
+    "name": "Glen Grant",
+    "slug": "glen_grant",
+    "country": "Scotland"
+  },
+  {
+    "name": "Glengyle (Kilkerran)",
+    "slug": "kilkerran",
+    "country": "Scotland"
+  },
+  {
+    "name": "Glen Keith",
+    "slug": "glen_keith",
+    "country": "Scotland"
+  },
+  {
+    "name": "Glenkinchie",
+    "slug": "glenkinchie",
+    "country": "Scotland"
+  },
+  {
+    "name": "Glenlivet",
+    "slug": "glenlivet",
+    "country": "Scotland"
+  },
+  {
+    "name": "Glenlochy",
+    "slug": "glenlochy",
+    "country": "Scotland"
+  },
+  {
+    "name": "Glenlossie",
+    "slug": "glenlossie",
+    "country": "Scotland"
+  },
+  {
+    "name": "Glen Mhor",
+    "slug": "glen_mhor",
+    "country": "Scotland"
+  },
+  {
+    "name": "Glenmorangie",
+    "slug": "glenmorangie",
+    "country": "Scotland"
+  },
+  {
+    "name": "Glen Moray",
+    "slug": "glen_moray",
+    "country": "Scotland"
+  },
+  {
+    "name": "Glen Ord",
+    "slug": "glen_ord",
+    "country": "Scotland"
+  },
+  {
+    "name": "Glenrothes",
+    "slug": "glenrothes",
+    "country": "Scotland"
+  },
+  {
+    "name": "Glen Scotia",
+    "slug": "glen_scotia",
+    "country": "Scotland"
+  },
+  {
+    "name": "Glen Spey",
+    "slug": "glen_spey",
+    "country": "Scotland"
+  },
+  {
+    "name": "Glentauchers",
+    "slug": "glentauchers",
+    "country": "Scotland"
+  },
+  {
+    "name": "Glenturret",
+    "slug": "glenturret",
+    "country": "Scotland"
+  },
+  {
+    "name": "Glenugie",
+    "slug": "glenugie",
+    "country": "Scotland"
+  },
+  {
+    "name": "Glenury Royal",
+    "slug": "glenury_royal",
+    "country": "Scotland"
+  },
+  {
+    "name": "GlenWyvis Distillery",
+    "slug": "glenwyvis",
+    "country": "Scotland"
+  },
+  {
+    "name": "Golden Distillery",
+    "slug": "golden",
+    "country": "United States"
+  },
+  {
+    "name": "Griffo Distillery",
+    "slug": "griffo",
+    "country": "United States"
+  },
+  {
+    "name": "Hakushu",
+    "slug": "hakushu",
+    "country": "Japan"
+  },
+  {
+    "name": "Hanyu",
+    "slug": "hanyu",
+    "country": "Japan"
+  },
+  {
+    "name": "Heaven Hill Distilleries",
+    "slug": "heaven_hill_distilleries,_inc.",
+    "country": "United States"
+  },
+  {
+    "name": "Helios Distillery",
+    "slug": "helios",
+    "country": "Japan"
+  },
+  {
+    "name": "Henstone Distillery Ltd.",
+    "slug": "henstone__ltd.",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "High Coast Distillery",
+    "slug": "high_coast",
+    "country": "Sweden"
+  },
+  {
+    "name": "Highland Distillery",
+    "slug": "highland",
+    "country": "Scotland"
+  },
+  {
+    "name": "Highland Park",
+    "slug": "highland_park",
+    "country": "Scotland"
+  },
+  {
+    "name": "High Wire Distilling Co.",
+    "slug": "high_wire_distilling_co.",
+    "country": "United States"
+  },
+  {
+    "name": "Hoffman Distillery / Old Commonwealth Distillery",
+    "slug": "hoffman__/_old_commonwealth",
+    "country": "United States"
+  },
+  {
+    "name": "Holladay",
+    "slug": "holladay",
+    "country": "United States"
+  },
+  {
+    "name": "Holyrood Distillery",
+    "slug": "holyrood",
+    "country": "Scotland"
+  },
+  {
+    "name": "Imperial",
+    "slug": "imperial",
+    "country": "Scotland"
+  },
+  {
+    "name": "Inchgower",
+    "slug": "inchgower",
+    "country": "Scotland"
+  },
+  {
+    "name": "In The Welsh Wind",
+    "slug": "in_the_welsh_wind",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Invergordon",
+    "slug": "invergordon",
+    "country": "Scotland"
+  },
+  {
+    "name": "Inverleven",
+    "slug": "inverleven",
+    "country": "Scotland"
+  },
+  {
+    "name": "Isle of Harris Distillers Ltd.",
+    "slug": "isle_of_harris_distillers_ltd.",
+    "country": "Scotland"
+  },
+  {
+    "name": "Isle of Jura",
+    "slug": "isle_of_jura",
+    "country": "Scotland"
+  },
+  {
+    "name": "Jack Daniel's",
+    "slug": "jack_daniel's",
+    "country": "United States"
+  },
+  {
+    "name": "Jim Beam",
+    "slug": "jim_beam",
+    "country": "United States"
+  },
+  {
+    "name": "John Distilleries",
+    "slug": "john_distilleries",
+    "country": "India"
+  },
+  {
+    "name": "Kagoshima",
+    "slug": "kagoshima",
+    "country": "Japan"
+  },
+  {
+    "name": "Kaikyo Distillery",
+    "slug": "kaikyo",
+    "country": "Japan"
+  },
+  {
+    "name": "Kanosuke Distillery",
+    "slug": "kanosuke",
+    "country": "Japan"
+  },
+  {
+    "name": "Karuizawa",
+    "slug": "karuizawa",
+    "country": "Japan"
+  },
+  {
+    "name": "Kavalan",
+    "slug": "kavalan",
+    "country": "Taiwan"
+  },
+  {
+    "name": "Kawasaki",
+    "slug": "kawasaki",
+    "country": "Japan"
+  },
+  {
+    "name": "Kentucky Bourbon Distillers",
+    "slug": "kentucky_bourbon_distillers",
+    "country": "United States"
+  },
+  {
+    "name": "Kilchoman",
+    "slug": "kilchoman",
+    "country": "Scotland"
+  },
+  {
+    "name": "Killowen Distillery",
+    "slug": "killowen",
+    "country": "Ireland"
+  },
+  {
+    "name": "Killyloch",
+    "slug": "killyloch",
+    "country": "Scotland"
+  },
+  {
+    "name": "Kinclaith",
+    "slug": "kinclaith",
+    "country": "Scotland"
+  },
+  {
+    "name": "Kingsbarns Distillery",
+    "slug": "kingsbarns",
+    "country": "Scotland"
+  },
+  {
+    "name": "Kininvie",
+    "slug": "kininvie",
+    "country": "Scotland"
+  },
+  {
+    "name": "Knockando",
+    "slug": "knockando",
+    "country": "Scotland"
+  },
+  {
+    "name": "Knockdhu",
+    "slug": "knockdhu",
+    "country": "Scotland"
+  },
+  {
+    "name": "Kumesen Distillery Co., Ltd.",
+    "slug": "kumesen__co.,_ltd.",
+    "country": "Japan"
+  },
+  {
+    "name": "Ladyburn",
+    "slug": "ladyburn",
+    "country": "Scotland"
+  },
+  {
+    "name": "Lagavulin",
+    "slug": "lagavulin",
+    "country": "Scotland"
+  },
+  {
+    "name": "Lagg",
+    "slug": "lagg",
+    "country": "Scotland"
+  },
+  {
+    "name": "Laphroaig",
+    "slug": "laphroaig",
+    "country": "Scotland"
+  },
+  {
+    "name": "Lawrenceburg Distillery",
+    "slug": "lawrenceburg",
+    "country": "United States"
+  },
+  {
+    "name": "Limestone Branch Distillery",
+    "slug": "limestone_branch",
+    "country": "United States"
+  },
+  {
+    "name": "Linkwood",
+    "slug": "linkwood",
+    "country": "Scotland"
+  },
+  {
+    "name": "Littlemill",
+    "slug": "littlemill",
+    "country": "Scotland"
+  },
+  {
+    "name": "Lochhead",
+    "slug": "lochhead",
+    "country": "Scotland"
+  },
+  {
+    "name": "Lochlea",
+    "slug": "lochlea",
+    "country": "Scotland"
+  },
+  {
+    "name": "Loch Lomond",
+    "slug": "loch_lomond",
+    "country": "Scotland"
+  },
+  {
+    "name": "Lochside",
+    "slug": "lochside",
+    "country": "Scotland"
+  },
+  {
+    "name": "Longmorn",
+    "slug": "longmorn",
+    "country": "Scotland"
+  },
+  {
+    "name": "Lossit",
+    "slug": "lossit",
+    "country": "Scotland"
+  },
+  {
+    "name": "Louisville Distilling Co LLC",
+    "slug": "louisville_distilling_co_llc",
+    "country": "United States"
+  },
+  {
+    "name": "Ludlow Whisky Company",
+    "slug": "ludlow_whisky_company",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Lux Row Distillers",
+    "slug": "lux_row_distillers",
+    "country": "United States"
+  },
+  {
+    "name": "Macallan",
+    "slug": "macallan",
+    "country": "Scotland"
+  },
+  {
+    "name": "Macduff",
+    "slug": "macduff",
+    "country": "Scotland"
+  },
+  {
+    "name": "Mackmyra",
+    "slug": "mackmyra",
+    "country": "Sweden"
+  },
+  {
+    "name": "Maker's Mark Distillery, Inc.",
+    "slug": "maker's_mark_,_inc.",
+    "country": "United States"
+  },
+  {
+    "name": "Malt Mill",
+    "slug": "malt_mill",
+    "country": "Scotland"
+  },
+  {
+    "name": "Mannochmore",
+    "slug": "mannochmore",
+    "country": "Scotland"
+  },
+  {
+    "name": "Matsui Shuzo",
+    "slug": "matsui_shuzo",
+    "country": "Japan"
+  },
+  {
+    "name": "MGP",
+    "slug": "mgp",
+    "country": "United States"
+  },
+  {
+    "name": "Michter's Distillery",
+    "slug": "michter's",
+    "country": "United States"
+  },
+  {
+    "name": "Midleton",
+    "slug": "midleton",
+    "country": "Ireland"
+  },
+  {
+    "name": "Millburn",
+    "slug": "millburn",
+    "country": "Scotland"
+  },
+  {
+    "name": "Miltonduff",
+    "slug": "miltonduff",
+    "country": "Scotland"
+  },
+  {
+    "name": "Miyagikyo",
+    "slug": "miyagikyo",
+    "country": "Japan"
+  },
+  {
+    "name": "Miyashita Sake Brewery",
+    "slug": "miyashita_sake_brewery",
+    "country": "Japan"
+  },
+  {
+    "name": "Monde Shuzou",
+    "slug": "monde_shuzou",
+    "country": "Japan"
+  },
+  {
+    "name": "Mortlach",
+    "slug": "mortlach",
+    "country": "Scotland"
+  },
+  {
+    "name": "Nantou Distillery",
+    "slug": "nantou",
+    "country": "Taiwan"
+  },
+  {
+    "name": "Nc'nean",
+    "slug": "nc'nean",
+    "country": "Scotland"
+  },
+  {
+    "name": "Nearest Green Distillery",
+    "slug": "nearest_green",
+    "country": "United States"
+  },
+  {
+    "name": "Nerikes Destilleri",
+    "slug": "nerikes_destilleri",
+    "country": "Sweden"
+  },
+  {
+    "name": "Nevada H&C Distilling Co.",
+    "slug": "nevada_h&c_distilling_co.",
+    "country": "United States"
+  },
+  {
+    "name": "Newton",
+    "slug": "newton",
+    "country": "Scotland"
+  },
+  {
+    "name": "Nishinomiya",
+    "slug": "nishinomiya",
+    "country": "Japan"
+  },
+  {
+    "name": "Nola",
+    "slug": "nola",
+    "country": "United States"
+  },
+  {
+    "name": "North British",
+    "slug": "north_british",
+    "country": "Scotland"
+  },
+  {
+    "name": "North Port",
+    "slug": "north_port",
+    "country": "Scotland"
+  },
+  {
+    "name": "Oban",
+    "slug": "oban",
+    "country": "Scotland"
+  },
+  {
+    "name": "Octomore (Closed)",
+    "slug": "octomore_(closed)",
+    "country": "Scotland"
+  },
+  {
+    "name": "Old Carter Whiskey Co.",
+    "slug": "old_carter_whiskey_co.",
+    "country": "United States"
+  },
+  {
+    "name": "Old Comber",
+    "slug": "old_comber",
+    "country": "Ireland"
+  },
+  {
+    "name": "Old Crow Distillery",
+    "slug": "old_crow",
+    "country": "United States"
+  },
+  {
+    "name": "Old Forester Distilling Co.",
+    "slug": "old_forester_distilling_co.",
+    "country": "United States"
+  },
+  {
+    "name": "Old Grand-Dad Distillery",
+    "slug": "old_grand-dad",
+    "country": "United States"
+  },
+  {
+    "name": "Old Midleton (1825-1975)",
+    "slug": "old_midleton_(1825-1975)",
+    "country": "Ireland"
+  },
+  {
+    "name": "Old Rip van Winkle",
+    "slug": "old_rip_van_winkle",
+    "country": "United States"
+  },
+  {
+    "name": "Penderyn Distillery",
+    "slug": "penderyn",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Piccadily",
+    "slug": "piccadily",
+    "country": "India"
+  },
+  {
+    "name": "Pittyvaich",
+    "slug": "pittyvaich",
+    "country": "Scotland"
+  },
+  {
+    "name": "Port Charlotte (Closed)",
+    "slug": "port_charlotte_(closed)",
+    "country": "Scotland"
+  },
+  {
+    "name": "Port Dundas",
+    "slug": "port_dundas",
+    "country": "Scotland"
+  },
+  {
+    "name": "Port Ellen",
+    "slug": "port_ellen",
+    "country": "Scotland"
+  },
+  {
+    "name": "Preservation Distillery",
+    "slug": "preservation",
+    "country": "United States"
+  },
+  {
+    "name": "Pulteney",
+    "slug": "pulteney",
+    "country": "Scotland"
+  },
+  {
+    "name": "Raasay",
+    "slug": "raasay",
+    "country": "Scotland"
+  },
+  {
+    "name": "Ransom",
+    "slug": "ransom",
+    "country": "United States"
+  },
+  {
+    "name": "Re:Find",
+    "slug": "re:find",
+    "country": "United States"
+  },
+  {
+    "name": "Rosebank",
+    "slug": "rosebank",
+    "country": "Scotland"
+  },
+  {
+    "name": "Roseisle",
+    "slug": "roseisle",
+    "country": "Scotland"
+  },
+  {
+    "name": "Ross & Squibb Distillery",
+    "slug": "ross_&_squibb",
+    "country": "United States"
+  },
+  {
+    "name": "Royal Brackla",
+    "slug": "royal_brackla",
+    "country": "Scotland"
+  },
+  {
+    "name": "Royal Lochnagar",
+    "slug": "royal_lochnagar",
+    "country": "Scotland"
+  },
+  {
+    "name": "Sakurao Distillery",
+    "slug": "sakurao",
+    "country": "Japan"
+  },
+  {
+    "name": "Sasanokawa Shuzo",
+    "slug": "sasanokawa_shuzo",
+    "country": "Japan"
+  },
+  {
+    "name": "Saxa Vord",
+    "slug": "saxa_vord",
+    "country": "Scotland"
+  },
+  {
+    "name": "Scapa",
+    "slug": "scapa",
+    "country": "Scotland"
+  },
+  {
+    "name": "Scratch",
+    "slug": "scratch",
+    "country": "United States"
+  },
+  {
+    "name": "Shizuoka",
+    "slug": "shizuoka",
+    "country": "Japan"
+  },
+  {
+    "name": "Speyburn",
+    "slug": "speyburn",
+    "country": "Scotland"
+  },
+  {
+    "name": "Speyside Distillery",
+    "slug": "speyside",
+    "country": "Scotland"
+  },
+  {
+    "name": "Spirit of Yorkshire Distillery",
+    "slug": "spirit_of_yorkshire",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Springbank",
+    "slug": "springbank",
+    "country": "Scotland"
+  },
+  {
+    "name": "Stein Distillery Inc.",
+    "slug": "stein__inc.",
+    "country": "United States"
+  },
+  {
+    "name": "St. George's Distillery",
+    "slug": "st._george's",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "St. George Spirits",
+    "slug": "st._george_spirits",
+    "country": "United States"
+  },
+  {
+    "name": "Stitzel-Weller",
+    "slug": "stitzel-weller",
+    "country": "United States"
+  },
+  {
+    "name": "St Magdalene",
+    "slug": "st_magdalene",
+    "country": "Scotland"
+  },
+  {
+    "name": "Strathclyde",
+    "slug": "strathclyde",
+    "country": "Scotland"
+  },
+  {
+    "name": "Strathearn",
+    "slug": "strathearn",
+    "country": "Scotland"
+  },
+  {
+    "name": "Stratheden",
+    "slug": "stratheden",
+    "country": "Scotland"
+  },
+  {
+    "name": "Strathisla",
+    "slug": "strathisla",
+    "country": "Scotland"
+  },
+  {
+    "name": "Strathmill",
+    "slug": "strathmill",
+    "country": "Scotland"
+  },
+  {
+    "name": "Talisker",
+    "slug": "talisker",
+    "country": "Scotland"
+  },
+  {
+    "name": "Tamdhu",
+    "slug": "tamdhu",
+    "country": "Scotland"
+  },
+  {
+    "name": "Tamnavulin",
+    "slug": "tamnavulin",
+    "country": "Scotland"
+  },
+  {
+    "name": "Teaninich",
+    "slug": "teaninich",
+    "country": "Scotland"
+  },
+  {
+    "name": "Teeling",
+    "slug": "teeling",
+    "country": "Ireland"
+  },
+  {
+    "name": "Teeling Whiskey Distillery",
+    "slug": "teeling_whiskey",
+    "country": "Ireland"
+  },
+  {
+    "name": "The Clydeside Distillery",
+    "slug": "the_clydeside",
+    "country": "Scotland"
+  },
+  {
+    "name": "The Dingle Whiskey Distillery",
+    "slug": "the_dingle_whiskey",
+    "country": "Ireland"
+  },
+  {
+    "name": "The Dublin Liberties Distillery",
+    "slug": "the_dublin_liberties",
+    "country": "Ireland"
+  },
+  {
+    "name": "The Glasgow Distillery Co.",
+    "slug": "the_glasgow__co.",
+    "country": "Scotland"
+  },
+  {
+    "name": "The Heart",
+    "slug": "the_heart",
+    "country": "United States"
+  },
+  {
+    "name": "The Lakes",
+    "slug": "the lakes",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "The Lindores Distilling Co. Ltd.",
+    "slug": "the_lindores_distilling_co._ltd.",
+    "country": "Scotland"
+  },
+  {
+    "name": "The Mars Shinshu Distillery",
+    "slug": "the_mars_shinshu",
+    "country": "Japan"
+  },
+  {
+    "name": "The Oxford Artisan Distillery",
+    "slug": "the_oxford_artisan",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "The Shed Distillery",
+    "slug": "the_shed",
+    "country": "Ireland"
+  },
+  {
+    "name": "Thirteenth Colony Distilleries",
+    "slug": "thirteenth_colony_distilleries",
+    "country": "United States"
+  },
+  {
+    "name": "Tobermory",
+    "slug": "tobermory",
+    "country": "Scotland"
+  },
+  {
+    "name": "Tomatin",
+    "slug": "tomatin",
+    "country": "Scotland"
+  },
+  {
+    "name": "Tomintoul",
+    "slug": "tomintoul",
+    "country": "Scotland"
+  },
+  {
+    "name": "Torabhaig",
+    "slug": "torabhaig",
+    "country": "Scotland"
+  },
+  {
+    "name": "Tormore",
+    "slug": "tormore",
+    "country": "Scotland"
+  },
+  {
+    "name": "Tsunuki",
+    "slug": "tsunuki",
+    "country": "Japan"
+  },
+  {
+    "name": "Tullamore (1829 - 1954)",
+    "slug": "tullamore_(1829_-_1954)",
+    "country": "Ireland"
+  },
+  {
+    "name": "Tullibardine",
+    "slug": "tullibardine",
+    "country": "Scotland"
+  },
+  {
+    "name": "Vinn",
+    "slug": "vinn",
+    "country": "United States"
+  },
+  {
+    "name": "Walsh Whiskey",
+    "slug": "walsh_whiskey",
+    "country": "Ireland"
+  },
+  {
+    "name": "Waterford Distillery",
+    "slug": "waterford",
+    "country": "Ireland"
+  },
+  {
+    "name": "Wester",
+    "slug": "wester",
+    "country": "Scotland"
+  },
+  {
+    "name": "Western Spirits Beverage Company",
+    "slug": "western_spirits_beverage_company",
+    "country": "United States"
+  },
+  {
+    "name": "Westland Distillery",
+    "slug": "westland",
+    "country": "United States"
+  },
+  {
+    "name": "WhistlePig",
+    "slug": "whistlepig",
+    "country": "United States"
+  },
+  {
+    "name": "White Peak Distillery",
+    "slug": "white_peak",
+    "country": "United Kingdom"
+  },
+  {
+    "name": "Widow Jane Distillery",
+    "slug": "widow_jane",
+    "country": "United States"
+  },
+  {
+    "name": "Wild Hare",
+    "slug": "wild_hare",
+    "country": "United States"
+  },
+  {
+    "name": "Wild Turkey Distillery",
+    "slug": "wild_turkey",
+    "country": "United States"
+  },
+  {
+    "name": "Willett Distillery",
+    "slug": "willett",
+    "country": "United States"
+  },
+  {
+    "name": "Willie's",
+    "slug": "willie's",
+    "country": "United States"
+  },
+  {
+    "name": "Wolfburn",
+    "slug": "wolfburn",
+    "country": "Scotland"
+  },
+  {
+    "name": "Woodford Reserve",
+    "slug": "woodford_reserve",
+    "country": "United States"
+  },
+  {
+    "name": "Yamazaki",
+    "slug": "yamazaki",
+    "country": "Japan"
+  },
+  {
+    "name": "Yoichi",
+    "slug": "yoichi",
+    "country": "Japan"
+  },
+  {
+    "name": "Yuza Distillery",
+    "slug": "yuza",
+    "country": "Japan"
+  }
+]
