@@ -78,9 +78,8 @@ CREATE TABLE IF NOT EXISTS "fact_market_monthly" (
   "whisky_sek_index_100" float NOT NULL
 );
 
-CREATE INDEX IF NOT EXISTS ON "fact_auction_monthly" ("auction_house_key");
-
-CREATE INDEX IF NOT EXISTS ON "fact_distillery_monthly" ("distillery_key");
+CREATE INDEX IF NOT EXISTS idx_fact_auction_house ON "fact_auction_monthly" ("auction_house_key");
+CREATE INDEX IF NOT EXISTS idx_fact_distillery ON "fact_distillery_monthly" ("distillery_key");
 
 COMMENT ON TABLE "dim_date" IS 'Gemensam tidsdimension för samtliga tabeller månadsvis';
 
