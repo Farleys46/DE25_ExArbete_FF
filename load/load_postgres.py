@@ -27,6 +27,7 @@ def load_gold_to_postgres():
     engine = create_engine(database_url)
     table_list = ", ".join(f"gold.{name}" for name in LOAD_ORDER)
 
+    # TRUNCATE så jag kan köra scriptet igen utan att de blir duplicates. 
     with engine.begin() as conn:
         conn.execute(text(f"TRUNCATE TABLE {table_list} CASCADE"))
 
