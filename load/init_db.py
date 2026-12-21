@@ -23,4 +23,4 @@ def init_db():
     print("DataBase schema created successfully.")
     
 if __name__ == "__main__":
-    init_db
+    init_db()
