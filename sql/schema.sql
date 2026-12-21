@@ -156,13 +156,3 @@ COMMENT ON COLUMN "fact_market_monthly"."omxs30_index_100" IS 'Bas 100 = 2009-01
 COMMENT ON COLUMN "fact_market_monthly"."sp500_sek_index_100" IS 'Bas 100 = 2009-01-01 (SEK)';
 
 COMMENT ON COLUMN "fact_market_monthly"."whisky_sek_index_100" IS 'Bas 100 = 2009-01-01 (viktat snitt i SEK)';
-
-ALTER TABLE "fact_auction_monthly" ADD FOREIGN KEY ("date_key") REFERENCES "dim_date" ("date_key") DEFERRABLE INITIALLY IMMEDIATE;
-
-ALTER TABLE "fact_auction_monthly" ADD FOREIGN KEY ("auction_house_key") REFERENCES "dim_auction_house" ("auction_house_key") DEFERRABLE INITIALLY IMMEDIATE;
-
-ALTER TABLE "fact_distillery_monthly" ADD FOREIGN KEY ("date_key") REFERENCES "dim_date" ("date_key") DEFERRABLE INITIALLY IMMEDIATE;
-
-ALTER TABLE "fact_distillery_monthly" ADD FOREIGN KEY ("distillery_key") REFERENCES "dim_distillery" ("distillery_key") DEFERRABLE INITIALLY IMMEDIATE;
-
-ALTER TABLE "fact_market_monthly" ADD FOREIGN KEY ("date_key") REFERENCES "dim_date" ("date_key");
