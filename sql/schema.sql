@@ -37,8 +37,8 @@ CREATE TABLE IF NOT EXISTS "dim_distillery" (
 );
 
 CREATE TABLE IF NOT EXISTS "fact_auction_monthly" (
-  "date_key" date NOT NULL,
-  "auction_house_key" int NOT NULL,
+  "date_key" date NOT NULL REFERENCES "dim_date" ("date_key") DEFERRABLE INITIALLY IMMEDIATE,
+  "auction_house_key" int NOT NULL REFERENCES "dim_auction_house" ("auction_house_key") DEFERRABLE INITIALLY IMMEDIATE,
   "winning_bid_mean_gbp" float NOT NULL,
   "winning_bid_mean_sek" float NOT NULL,
   "trading_volume_gbp" float NOT NULL,
@@ -47,9 +47,9 @@ CREATE TABLE IF NOT EXISTS "fact_auction_monthly" (
   PRIMARY KEY ("date_key", "auction_house_key")
 );
 
-CREATE TABLE IF NOT EXISTS"fact_distillery_monthly" (
-  "date_key" date NOT NULL,
-  "distillery_key" int NOT NULL,
+CREATE TABLE IF NOT EXISTS "fact_distillery_monthly" (
+  "date_key" date NOT NULL REFERENCES "dim_date" ("date_key") DEFERRABLE INITIALLY IMMEDIATE,
+  "distillery_key" int NOT NULL REFERENCES "dim_distillery" ("distillery_key") DEFERRABLE INITIALLY IMMEDIATE,
   "winning_bid_min_gbp" float,
   "winning_bid_mean_gbp" float NOT NULL,
   "winning_bid_max_gbp" float NOT NULL,
@@ -63,7 +63,7 @@ CREATE TABLE IF NOT EXISTS"fact_distillery_monthly" (
 );
 
 CREATE TABLE IF NOT EXISTS "fact_market_monthly" (
-  "date_key" date PRIMARY KEY,
+  "date_key" date PRIMARY KEY REFERENCES "dim_date" ("date_key") DEFERRABLE INITIALLY IMMEDIATE,
   "gbp_sek_avg" float NOT NULL,
   "usd_sek_avg" float NOT NULL,
   "omxs30_sek" float NOT NULL,
@@ -156,13 +156,3 @@ COMMENT ON COLUMN "fact_market_monthly"."omxs30_index_100" IS 'Bas 100 = 2009-01
 COMMENT ON COLUMN "fact_market_monthly"."sp500_sek_index_100" IS 'Bas 100 = 2009-01-01 (SEK)';
 
 COMMENT ON COLUMN "fact_market_monthly"."whisky_sek_index_100" IS 'Bas 100 = 2009-01-01 (viktat snitt i SEK)';
-
-ALTER TABLE "fact_auction_monthly" ADD FOREIGN KEY ("date_key") REFERENCES "dim_date" ("date_key") DEFERRABLE INITIALLY IMMEDIATE;
-
-ALTER TABLE "fact_auction_monthly" ADD FOREIGN KEY ("auction_house_key") REFERENCES "dim_auction_house" ("auction_house_key") DEFERRABLE INITIALLY IMMEDIATE;
-
-ALTER TABLE "fact_distillery_monthly" ADD FOREIGN KEY ("date_key") REFERENCES "dim_date" ("date_key") DEFERRABLE INITIALLY IMMEDIATE;
-
-ALTER TABLE "fact_distillery_monthly" ADD FOREIGN KEY ("distillery_key") REFERENCES "dim_distillery" ("distillery_key") DEFERRABLE INITIALLY IMMEDIATE;
-
-ALTER TABLE "fact_market_monthly" ADD FOREIGN KEY ("date_key") REFERENCES "dim_date" ("date_key");
