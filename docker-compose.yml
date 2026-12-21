@@ -1,0 +1,17 @@
+services:
+  db:
+    image: postgres:16
+    container_name: whisky_postgres
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB}
+    ports:
+      - "${POSTGRES_PORT}:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./sql/schema.sql:/docker-entrypoint-initdb.d/01_schema.sql # Satt 01, ifall fler sql filer kommer till senare.
+
+
+volumes:
+  postgres_data:
